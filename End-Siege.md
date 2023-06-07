@@ -11,14 +11,12 @@
           "tag": "minecraft:dirt"
         },
         {
-          "nbtType": "ALL_NBT",
           "item": "minecraft:potion",
           "nbt": "{Potion:\"minecraft:long_leaping\"}"
         },
         {
-          "nbtType": "PARTIAL_NBT",
           "item": "minecraft:stone_axe",
-          "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",\"lvl:3\"}]}"
+          "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",lvl:3}]}"
         }
       ]
     }
@@ -28,14 +26,8 @@
 3. `contents`: This is a JSON array denoting what items belong in this chest.*
     
     a. `item`: JSON array of JSON objects containing the registry names of the items desired.**
-   
-    b. [OPTIONAL] `nbtType`:
 
-        i. Use `ALL_NBT` if you want all nbt on an item to match.
-        
-        ii. Use `PARTIAL_NBT` if you want a specific part of the item nbt to match.
-
-    c. [OPTIONAL] `nbt`: Only required if using `PARTIAL_NBT` as the nbt type.***
+    b. [OPTIONAL] `nbt`: Only required if you want an item with nbt (like enchantments or durability)***
 
 \* The maximum number of items allowed in this array is 27.
 
