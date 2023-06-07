@@ -18,7 +18,7 @@
         {
           "nbtType": "PARTIAL_NBT",
           "item": "minecraft:stone_axe",
-          "nbt": "{Enchantments:[{id:\"minecraft:unbreaking,lvl:3\"}]}"
+          "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",\"lvl:3\"}]}"
         }
       ]
     }
