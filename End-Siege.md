@@ -65,23 +65,23 @@
 2. `entities`: JSON Array containing registry names of entities.
 3. `effects`: JSON Array of JSON Objects containing potion effects to apply to the entity.
     
-    i. `mobEffect`: Registry name of the effect to give to the entity.
+    a. `mobEffect`: Registry name of the effect to give to the entity.
 
-    ii. `amplifier`: Amplifier of the effect.
+    b. `amplifier`: Amplifier of the effect.
 
-    iii. `duration`: Duration (in ticks) the effect should last for.
+    c. `duration`: Duration (in ticks) the effect should last for.
 
-    iv. `ambient`: Whether or not the effect should have ambient particles.
+    d. `ambient`: Whether or not the effect should have ambient particles.
 
-    v. `visible`: Whether or not the effect particles should be visible. 
+    e. `visible`: Whether or not the effect particles should be visible. 
 
 4. `equipment`: JSON Array of JSON Objects containing items to give to the entity.
     
-    i. `slot`: Should be either  Should be `HEAD`, `CHEST`, `LEGS`, `FEET`, `MAINHAND`, or `OFFHAND`.
+    a. `slot`: Should be either  Should be `HEAD`, `CHEST`, `LEGS`, `FEET`, `MAINHAND`, or `OFFHAND`.
     
-    ii. `item`: Registry name of the item to give to the entity.
+    b. `item`: Registry name of the item to give to the entity.
     
-    iii. [OPTIONAL] `nbt`: Any nbt data you want the item to have***
+    c. [OPTIONAL] `nbt`: Any nbt data you want the item to have***
 
 ***
 ## Disabling Recipes
