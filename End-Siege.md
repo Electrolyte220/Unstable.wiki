@@ -20,6 +20,9 @@
         }
       ]
     }
+
+Should be placed in this location: `<datapack root>\data\unstable\end_siege\chest_data\<file name>.json`
+
 ## File Breakdown:
 1. `type`: This denotes the data this file will hold. For chest data, this field should be `unstable:chest_data`.
 2. `location`: This denotes what chest these items will pertain to. This field can be `NORTH`, `SOUTH`, `EAST`, or `WEST`.
@@ -60,7 +63,9 @@
         }
       ]
     }
-***
+
+Should be placed in this location: `<datapack root>\data\unstable\end_siege\entity_data\<file name>.json`
+
 ## File Breakdown:
 1. `type`: This denotes the data this file will hold. For chest data, this field should be `unstable:entity_data`.
 2. `entities`: JSON Array containing registry names of entities.
