@@ -27,7 +27,7 @@
     
     a. `item`: JSON array of JSON objects containing the registry names of the items desired.**
 
-    b. [OPTIONAL] `nbt`: Only required if you want an item with nbt (like enchantments or durability)***
+    b. [OPTIONAL] `nbt`: Only required if you want an item with nbt (like enchantments or durability).***
 
     
 ># Entity Data
@@ -81,7 +81,7 @@
     
     b. `item`: Registry name of the item to give to the entity.
     
-    c. [OPTIONAL] `nbt`: Any nbt data you want the item to have***
+    c. [OPTIONAL] `nbt`: Any nbt data you want the item to have.***
 
 ***
 ## Disabling Recipes
