@@ -29,6 +29,7 @@
 
     b. [OPTIONAL] `nbt`: Only required if you want an item with nbt (like enchantments or durability).***
 
+***
     
 ># Entity Data
 ## Example File 
