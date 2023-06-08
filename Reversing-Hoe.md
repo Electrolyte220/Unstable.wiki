@@ -7,6 +7,9 @@
       },
       "output": "minecraft:diamond_block"
     }
+
+Should be placed in this location: `<datapack root>\data\unstable\reversing_hoe\transmutation\<file name>.json`
+
 ## File Breakdown:
 1. `type`: This denotes the data this file will hold. For transmutations, this field should be `unstable:transmutation`.
 2. `input`: JSON Array containing the registry of the block to be transmuted.
@@ -23,7 +26,10 @@
       "block": "minecraft:beetroots",
       "property": "age"
     }
-***
+
+
+Should be placed in this location: `<datapack root>\data\unstable\reversing_hoe\property_regression\<file name>.json`
+
 ## File Breakdown:
 1. `type`: This denotes the data this file will hold. For property regression, this field should be `unstable:property_regression`.
 2. `block`: Registry name of the block to perform property regression on.
