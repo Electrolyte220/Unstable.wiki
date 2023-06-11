@@ -90,10 +90,6 @@ Should be placed in this location: `<datapack root>\data\unstable\end_siege\enti
     c. [OPTIONAL] `nbt`: Any nbt data you want the item to have.***
 
 ***
-## Disabling Recipes
-To disable certain recipes, make sure the name of the file matches the recipe you want to disable, and put this as the contents of the file:
-`{"type": "forge:false"}`
-***
 
 \* The maximum number of items allowed in this array is 27.
 
