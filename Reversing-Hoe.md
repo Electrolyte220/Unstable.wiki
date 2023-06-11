@@ -37,10 +37,6 @@ Should be placed in this location: `<datapack root>\data\unstable\reversing_hoe\
 3. `property`: Name of the property to alter. **
 
 ***
-## Disabling Recipes
-To disable certain recipes, make sure the name of the file matches the recipe you want to disable, and put this as the contents of the file:
-`{"type": "forge:false"}`
-***
 
 \* Can be swappped for `tag` if using a block tag.
 
