@@ -67,7 +67,7 @@ Should be placed in this location: `<datapack root>\data\unstable\end_siege\ches
 Should be placed in this location: `<datapack root>\data\unstable\end_siege\entity_data\<file name>.json`
 
 ## File Breakdown:
-1. `type`: This denotes the data this file will hold. For chest data, this field should be `unstable:entity_data`.
+1. `type`: This denotes the data this file will hold. For entity data, this field should be `unstable:entity_data`.
 2. `entities`: JSON Array containing registry names of entities.
 3. `effects`: JSON Array of JSON Objects containing potion effects to apply to the entity.
     
