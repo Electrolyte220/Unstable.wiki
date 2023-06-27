@@ -83,7 +83,7 @@ Should be placed in this location: `<datapack root>\data\unstable\end_siege\enti
 
 4. `equipment`: JSON Array of JSON Objects containing items to give to the entity.
     
-    a. `slot`: Should be either  Should be `HEAD`, `CHEST`, `LEGS`, `FEET`, `MAINHAND`, or `OFFHAND`.
+    a. `slot`: Should be either  `HEAD`, `CHEST`, `LEGS`, `FEET`, `MAINHAND`, or `OFFHAND`.
     
     b. `item`: Registry name of the item to give to the entity.
     
